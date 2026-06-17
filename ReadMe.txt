@@ -1,0 +1,1 @@
+To run Gradio code successfully, you can either run the Project fully to create new trained models for Gradio deployment or you can use the models I saved in "models created from project" folder by just dropping the models at the same location of House Pricing Project ipynb file incase you only want to use Gradio part of code.
